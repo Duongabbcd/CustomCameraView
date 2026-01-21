@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:id="@+id/foodAnalyze"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_24sdp"
+        android:visibility="visible">
+
+        <ProgressBar
+            android:id="@+id/foodProgress"
+            android:layout_width="@dimen/_24sdp"
+            android:layout_height="match_parent"
+            android:indeterminateTint="@color/white"
+            android:padding="@dimen/_4sdp"
+            app:layout_constraintEnd_toStartOf="@id/foodTitle"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <ImageView
+            android:id="@+id/foodIcon"
+            android:layout_width="@dimen/_24sdp"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/imageView"
+            android:padding="@dimen/_4sdp"
+            android:src="@drawable/icon_language"
+            android:visibility="gone"
+            app:layout_constraintEnd_toStartOf="@id/foodTitle"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/foodTitle"
+            style="@style/CustomTextStyle14sp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="@string/analyzing_food"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

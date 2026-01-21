@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">CustomCameraView</string>
+
+    <string name="analyzing_volume">Analyzing volume</string>
+    <string name="analyzing_food">Analyzing food</string>
+    <string name="analyzing_calories">Analyzing calories and nutrients.</string>
+
+    <string name="title_grant_Permission">Grant Permission</string>
+    <string name="message_grant_Permission">Please grant all permissions to access additional functionality.</string>
+    <string name="goto_setting">Go to setting</string>
+    <string name="cancel">Cancel</string>
+    <string name="imageView">imageView</string>
+
+    <string name="permission_denied">Permission denied</string>
+    <string name="recognizing">Recognizing…</string>
+    <string name="take_a_few">This process may take a few seconds</string>
+</resources>
